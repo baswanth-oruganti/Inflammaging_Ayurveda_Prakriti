@@ -1,6 +1,6 @@
 # Genetic Inflammatory Index (GII)
 
-A Python implementation of the **Genetic Inflammatory Index (GII)** framework proposed for quantifying constitutional inflammatory architecture based on Prakriti-informed genetic predisposition.
+A Python implementation of the **Genetic Inflammatory Index (GII)** framework proposed for quantifying constitutional inflammatory architecture based on Prakriti-based phenotypic stratification to predict susceptibility to inflammaging.
 
 ## Overview
 
